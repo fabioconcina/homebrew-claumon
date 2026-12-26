@@ -5,21 +5,21 @@
 class Claumon < Formula
   desc "Real-time Claude Code dashboard — monitors API usage, token costs, sessions, and memory files"
   homepage "https://github.com/fabioconcina/claumon"
-  version "0.22.1"
+  version "0.23.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fabioconcina/claumon/releases/download/v0.22.1/claumon-darwin-amd64.tar.gz"
-      sha256 "e030ccec294c62fac5a164d1fd3c486507957b51f3bfa56bfcaeec6f03241d39"
+      url "https://github.com/fabioconcina/claumon/releases/download/v0.23.0/claumon-darwin-amd64.tar.gz"
+      sha256 "2a05776d21bb800576ab5b25850855badea70acbe030744f51711b4497294022"
 
       define_method(:install) do
         bin.install "claumon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fabioconcina/claumon/releases/download/v0.22.1/claumon-darwin-arm64.tar.gz"
-      sha256 "41eaedad785e836e7e2715eb334d878aa6e303af5f9991e3d24a1368f974b553"
+      url "https://github.com/fabioconcina/claumon/releases/download/v0.23.0/claumon-darwin-arm64.tar.gz"
+      sha256 "56cf616b28a393c430b4422276b9c12a054c15bdd4b419be4aba127426528379"
 
       define_method(:install) do
         bin.install "claumon"
@@ -29,15 +29,15 @@ class Claumon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fabioconcina/claumon/releases/download/v0.22.1/claumon-linux-amd64.tar.gz"
-      sha256 "d25d6938fb4a1b43a2196e2762c2f2f6ae16698e5878cf1c92ca8a87682c9061"
+      url "https://github.com/fabioconcina/claumon/releases/download/v0.23.0/claumon-linux-amd64.tar.gz"
+      sha256 "e43f47021aa6fedd64353320db2fa1157622f612ebb28d0f4530a10cea359b5f"
       define_method(:install) do
         bin.install "claumon"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fabioconcina/claumon/releases/download/v0.22.1/claumon-linux-arm64.tar.gz"
-      sha256 "027ca2acd01827fc2fb13b057d3cb5ae8b1da5929c4e5fb1fb79e30daa91c1b2"
+      url "https://github.com/fabioconcina/claumon/releases/download/v0.23.0/claumon-linux-arm64.tar.gz"
+      sha256 "e4fb5bd63e43ebe787c2e83e67548016b61117ef7ec4032f655eb69f989e4f12"
       define_method(:install) do
         bin.install "claumon"
       end
